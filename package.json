@@ -1,0 +1,24 @@
+{
+  "name": "node-microservices",
+  "version": "1.0.0",
+  "description": "A production-grade Node.js microservices architecture",
+  "private": true,
+  "workspaces": [
+    "api-gateway",
+    "services/*",
+    "shared"
+  ],
+  "scripts": {
+    "start": "docker-compose up",
+    "dev": "npm run dev --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "keywords": [
+    "microservices",
+    "node.js",
+    "express",
+    "docker"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}

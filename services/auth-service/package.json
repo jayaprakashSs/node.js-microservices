@@ -1,0 +1,24 @@
+{
+  "name": "@node-microservices/auth-service",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.1",
+    "dotenv": "^16.0.3",
+    "redis": "^4.6.7",
+    "prisma": "^5.0.0",
+    "@prisma/client": "^5.0.0",
+    "@node-microservices/shared": "1.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

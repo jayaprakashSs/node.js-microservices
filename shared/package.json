@@ -1,0 +1,11 @@
+{
+  "name": "@node-microservices/shared",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "dependencies": {
+    "jsonwebtoken": "^9.0.0",
+    "winston": "^3.0.0",
+    "joi": "^17.0.0"
+  }
+}
